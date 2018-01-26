@@ -1,5 +1,5 @@
 The Registry manages birth, death, and marriage records for Boston. They are one of the highest-trafficked parts boston.gov and have records going back to 1630! They are on the 2nd floor, and the head of Registry is patty.mcmahon (at) boston.gov. The sell about [60,000 records per year](https://github.com/joshuagee/Forms/files/438080/Registry.cert.requests.counter.and.mail.2013.vs.2015.calendar.years.xlsx).  
-We've been working with Registry to move some of their transactions online. Currently, they can only be done via mail, fax, or in person. 
+We've been working with Registry to move some of their transactions online. Currently, registry certs can only be done via mail, fax, or in person. 
 
 ## Death Certs
 
