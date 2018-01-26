@@ -1,10 +1,9 @@
-The Registry manages birth, death, and marriage records for Boston. They are one of the highest-trafficked parts boston.gov and have records going back to 1630! They are on the 2nd floor, and the head of Registry is patty.mcmahon (at) boston.gov.
-
+The Registry manages birth, death, and marriage records for Boston. They are one of the highest-trafficked parts boston.gov and have records going back to 1630! They are on the 2nd floor, and the head of Registry is patty.mcmahon (at) boston.gov. The sell about [60,000 records per year](https://github.com/joshuagee/Forms/files/438080/Registry.cert.requests.counter.and.mail.2013.vs.2015.calendar.years.xlsx).  
 We've been working with Registry to move some of their transactions online. Currently, they can only be done via mail, fax, or in person. 
 
 ## Death Certs
 
-We started with Death Certificates because there are no state laws regulating how they can be requested. Patty's team has, over several years, been manually converting death certificates into a structured database. They have all deaths back to 1956 entered, and new deaths are entered.  
+We started with Death Certificates because there are no state laws regulating how they can be requested. Also, Death Certificates are public record, so there are many fewer security and privacy concerns. Patty's team has, over several years, been manually converting death certificates into a structured database. All deaths back to 1956 are in the database, and new deaths are entered. When someone requests a pre-1956 record, that is entered as well. Because the records were entered manually, some of the data is inconsistent (sometimes we have a specific date of death, sometimes just the year. There are issues like this for most fields.)
 
 ## Birth Certificates
 
