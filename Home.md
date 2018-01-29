@@ -3,7 +3,7 @@ We've been working with Registry to move some of their transactions online. Curr
 
 ## Death Certs
 
-We started with Death Certificates because there are no state laws regulating how they can be requested. Also, Death Certificates are public record, so there are many fewer security and privacy concerns. Patty's team has, over several years, been manually converting death certificates into a structured database. All deaths back to 1956 are in the database, and new deaths are entered. When someone requests a pre-1956 record, that is entered as well. Because the records were entered manually, some of the data is inconsistent (sometimes we have a specific date of death, sometimes just the year. There are issues like this for most fields.)
+We started with Death Certificates because there are no state laws regulating how they can be requested. Also, Death Certificates are public record, so there are many fewer security and privacy concerns. Patty's team has, over several years, been manually converting death certificates into a structured database. All deaths back to 1956 are in the database, and new deaths are entered. When someone requests a pre-1956 record, that is entered as well. Because the records were entered manually, some of the data is inconsistent (sometimes we have a specific date of death, sometimes just the year. There are issues like this for most fields.) [Project files](https://drive.google.com/drive/folders/1bNSBWydlwLVhHqpkTAfdK5uNEtx6Qmuv?usp=sharing). 
 
 ## Birth Certificates
 
