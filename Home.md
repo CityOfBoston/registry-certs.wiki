@@ -2,7 +2,7 @@ The Registry manages birth, death, and marriage records for Boston. They are one
 
 Digital has been working with Registry to move certificate transactions online. In the past, registry certificates could only be purchased via mail, fax, or in person. Death certificates can be now be purchased online. Birth and marriage certificate capabilities are on the horizon.
 
-## Death Certs
+## Death Certificates
 
 We started with Death Certificates because there are no state laws regulating how that those documents can be requested. Death Certificates are public record, so there are fewer security and privacy concerns. Patty's team has been manually converting death certificates into a structured database over the last few years. The database records currently go back to 1956.
 
