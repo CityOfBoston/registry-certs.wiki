@@ -1,6 +1,6 @@
 The Registry manages birth, marriage, and death records for Boston, with records dating as far back as 1630. They complete upwards of 100,000 transactions a year. As a result, they are one of the highest trafficked parts of [Boston.gov](https://www.boston.gov/) and a vital constituent service.
 
-The Department of Innovation and Technology’s Digital Team is bringing these records online. The majority of certificates can currently only be purchased by mail, fax, or in-person. A [web application](https://registry.boston.gov/death) to order death certificates launched in March 2018 and DoIT is currently working on digitizing birth/marriage certificates as well.
+The Department of Innovation and Technology’s (DoIT) Digital Team is bringing these records online. The majority of certificates can currently only be purchased by mail, fax, or in-person. A [web application](https://registry.boston.gov/death) to order death certificates launched in March 2018 and DoIT is currently working on digitizing birth/marriage certificates as well.
 
 ### Where We Started
 We started by digitizing the ordering process for death certificates because of the way the laws are structured in Massachusetts. Death certificates are entirely public record throughout the Commonwealth, so there are fewer privacy and security concerns associated with them. This made them a good starting place for our team.
