@@ -1,19 +1,30 @@
-The Registry manages birth, death, and marriage records for Boston. They are one of the highest-trafficked parts boston.gov and care for records going back to 1630. Registry is located on the 2nd floor of Boston City Hall and is run by Registrar, Patty McMahon. They complete about [60,000 record transactions per year](https://github.com/joshuagee/Forms/files/438080/Registry.cert.requests.counter.and.mail.2013.vs.2015.calendar.years.xlsx).
+The Registry manages birth, marriage, and death records for Boston, with records dating as far back as 1630. They complete upwards of 100,000 transactions a year. As a result, they are one of the highest trafficked parts of [Boston.gov](https://www.boston.gov/) and a vital constituent service.
 
-Digital has been working with Registry to move certificate transactions online. In the past, registry certificates could only be purchased via mail, fax, or in person. Death certificates can be now be purchased online. Birth and marriage certificate capabilities are on the horizon.
+The Department of Innovation and Technology’s Digital Team is bringing these records online. The majority of certificates can currently only be purchased by mail, fax, or in-person. A [web application](https://registry.boston.gov/death) to order death certificates launched in March 2018 and DoIT is currently working on digitizing birth/marriage certificates as well.
 
-## Death Certificates
+### Where We Started
+We started by digitizing the ordering process for death certificates because of the way the laws are structured in Massachusetts. Death certificates are entirely public record throughout the Commonwealth, so there are fewer privacy and security concerns associated with them. This made them a good starting place for our team.
 
-We started with Death Certificates because there are no state laws regulating how that those documents can be requested. Death Certificates are public record, so there are fewer security and privacy concerns. Patty's team has been manually converting death certificates into a structured database over the last few years. The database records currently go back to 1956.
+Patty McMahon, Boston's Registrar, leads the Registry Department and has been working to manually convert death certificates into a comprehensive database over the past few years. The database currently has records stretching back to 1956.
 
-Whenever someone requests a pre-1956 record, that record is entered manually into the database as well. Because the records were entered manually, some of the data is inconsistent (sometimes we have a specific date of death, sometimes just the year. There are issues like this for most fields.) [Project files](https://drive.google.com/drive/folders/1bNSBWydlwLVhHqpkTAfdK5uNEtx6Qmuv?usp=sharing). 
+We were able to leverage this database to connect it to a user-facing application on [Boston.gov](https://www.boston.gov/) which allows constituents to order death certificates online. Payment processing is routed through [Stripe](https://stripe.com/). The Registry receives the payment as well as the order request and can then ship a certified copy of the death certificate to the constituent by mail.
 
-## Birth Certificates
+We successfully launched the death certificates application in March 2018 and have seen increases in online purchases (versus in person or by mail) since implementation. You can read more about the project [here](https://medium.com/innovation-and-technology/bringing-death-certificates-to-life-with-agile-tools-dcb0174cdc1a).
 
-This project has been prioritized due to an increase in demand to meet the needs of the REAL ID Act. Birth certificates can only be ordered in person or via mail currently. There is a state law that says if a person's parents weren't married when they were born, the record is restricted (e.g. protected). This makes building an online ordering capability challenging. There will be significant security challenges here since birth certificates are more sensitive. 
+#### Contacts
+- City Registrar: Patty McMahon
+- Product Management: Rachel Braun
+- Engineering: Fin Hopkins
 
-## Marriage Licenses / Certificates
+### What We're Working On Now
+After having digitized the ordering of death certificates, we've moved our focus to doing the same for birth certificates. This will be more complicated to build because state law prohibits access to the records of individuals whose parents were not married when they were born. These *restricted* records create an inherent security and privacy challenge for us to tackle.
 
-This project is being planned in conjunction with Birth Certificates. There are two different processes that can move online: ordering a copy of a marriage license and applying for a marriage license.
+The birth certificates application is currently in the early planning phases and should begin development in late Summer 2018.
 
-On applyng: Couples who wish to marry come into City Hall and fill out a form at a computer kiosk. Those declaring their intent to be married both have to be present in person. The couple could potentially enter their information online and come into City Hall to present their ID and finished the process. 
+#### Contacts
+- City Registrar: Patty McMahon
+- Product Management: Wesley De Silvestro, Rachel Braun
+- Engineering: John Fleurimond, Fin Hopkins
+
+### Looking Towards the Future
+We plan to develop and launch applications for birth and marriage certificates by Fall 2019.
