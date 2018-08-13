@@ -7,9 +7,9 @@ We started by digitizing the ordering process for death certificates because of 
 
 Patty McMahon, Boston's Registrar, leads the Registry Department and has been working to manually convert death certificates into a comprehensive database over the past few years. The database currently has records stretching back to 1956.
 
-We were able to leverage this database to connect it to a user-facing application on [Boston.gov](https://www.boston.gov/) which allows constituents to order death certificates online. Payment processing is routed through [Stripe](https://stripe.com/). The Registry receives the payment as well as the order request and can then ship a certified copy of the death certificate to the constituent by mail.
+We were able to leverage this database to connect it to a user-facing application on [Boston.gov](https://www.boston.gov/) that allows constituents to order death certificates online. Payment processing is routed through [Stripe](https://stripe.com/). The Registry receives the order request and payment then ships a certified copy of the death certificate to the constituent by mail.
 
-We successfully launched the death certificates application in March 2018 and have seen increases in online purchases (versus in person or by mail) since implementation. You can read more about the project [here](https://medium.com/innovation-and-technology/bringing-death-certificates-to-life-with-agile-tools-dcb0174cdc1a).
+We successfully launched the death certificates application in March 2018 and have seen a rapid increase in online purchases (versus in person or by mail) since implementation. You can read more about the project [here](https://medium.com/innovation-and-technology/bringing-death-certificates-to-life-with-agile-tools-dcb0174cdc1a).
 
 #### Contacts
 - City Registrar: Patty McMahon
@@ -17,14 +17,4 @@ We successfully launched the death certificates application in March 2018 and ha
 - Engineering: Fin Hopkins
 
 ### What We're Working On Now
-After having digitized the ordering of death certificates, we've moved our focus to doing the same for birth certificates. This will be more complicated to build because state law prohibits access to the records of individuals whose parents were not married when they were born. These *restricted* records create an inherent security and privacy challenge for us to tackle.
-
-The birth certificates application is currently in the early planning phases and should begin development in late Summer 2018.
-
-#### Contacts
-- City Registrar: Patty McMahon
-- Product Management: Wesley De Silvestro, Rachel Braun
-- Engineering: John Fleurimond, Fin Hopkins
-
-### Looking Towards the Future
-We plan to develop and launch applications for birth and marriage certificates by Fall 2019.
+After having digitized the ordering of death certificates, we've moved our focus to doing the same for [birth certificates](birth certificates).
