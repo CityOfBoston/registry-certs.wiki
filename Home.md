@@ -17,4 +17,4 @@ We successfully launched the death certificates application in March 2018 and ha
 - Engineering: Fin Hopkins
 
 ### What We're Working On Now
-After having digitized the ordering of death certificates, we've moved our focus to doing the same for [birth certificates](birth certificates).
+After digitizing death certificates, we've now moved our focus to [birth certificates](Birth-Certificates).
