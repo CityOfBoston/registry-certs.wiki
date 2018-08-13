@@ -17,4 +17,4 @@ We successfully launched the death certificates application in March 2018 and ha
 - Engineering: Fin Hopkins
 
 ### What We're Working On Now
-After digitizing death certificates, we've now moved our focus to [birth certificates](Birth-Certificates).
+After digitizing death certificates, we've now moved our focus to [birth certificates](https://github.com/CityOfBoston/digital/wiki/Birth-Certificates).
